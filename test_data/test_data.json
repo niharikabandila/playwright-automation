@@ -1,8 +1,8 @@
 {
   "users": [
     {
-      "username": "testuser1",
-      "password": "password1",
+      "username": "niharika@growstack.ai",
+      "password": "Growstack@123",
       "email": "test1@example.com"
     },
     {
@@ -13,6 +13,13 @@
   ],
   "urls": {
     "base_url": "https://example.com",
-    "login_url": "https://example.com/login"
-  }
+    "login_url": "https://example.com/login",
+    "growstack_url": "https://dev.growstack.ai/"
+  },
+  "growstack_credentials": [
+    {
+      "username": "niharika@growstack.ai",
+      "password": "Growstack@123"
+    }
+  ]
 }

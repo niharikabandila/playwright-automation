@@ -2,5 +2,6 @@ venv/
 .pytest_cache/
 __pycache__/
 reports/
+screenshots/
 .idea/
 .vscode/
